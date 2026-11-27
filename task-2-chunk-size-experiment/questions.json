@@ -1,0 +1,63 @@
+
+[
+  {
+    "id": 1,
+    "question": "Who is responsible for owning and updating the employee handbook?",
+    "correct_page": 1,
+    "expected_answer": "People Operations owns the handbook."
+  },
+  {
+    "id": 2,
+    "question": "Where can employees find the company's standard working schedule and attendance rules?",
+    "correct_page": 2,
+    "expected_answer": "The Working Hours and Attendance policy."
+  },
+  {
+    "id": 3,
+    "question": "How many annual paid leave days does the company provide?",
+    "correct_page": 3,
+    "expected_answer": "18 annual paid leave days."
+  },
+  {
+    "id": 4,
+    "question": "When does the company pay employees their monthly salary?",
+    "correct_page": 4,
+    "expected_answer": "On the last working day of each month."
+  },
+  {
+    "id": 5,
+    "question": "Where is the emergency assembly point located?",
+    "correct_page": 5,
+    "expected_answer": "Outside the main entrance."
+  },
+  {
+    "id": 6,
+    "question": "Which email address should employees contact if they suspect their account has been compromised?",
+    "correct_page": 6,
+    "expected_answer": "security@northstar.example"
+  },
+  {
+    "id": 7,
+    "question": "What information must employees avoid entering into public AI tools?",
+    "correct_page": 7,
+    "expected_answer": "Sensitive company or personal information."
+  },
+  {
+    "id": 8,
+    "question": "Which section explains how employees can raise workplace grievances?",
+    "correct_page": 8,
+    "expected_answer": "Conduct, Respect, and Grievances."
+  },
+  {
+    "id": 9,
+    "question": "During which months are formal employee performance reviews conducted?",
+    "correct_page": 9,
+    "expected_answer": "June and December."
+  },
+  {
+    "id": 10,
+    "question": "How many calendar days of notice must an employee provide when resigning?",
+    "correct_page": 10,
+    "expected_answer": "30 calendar days."
+  }
+]

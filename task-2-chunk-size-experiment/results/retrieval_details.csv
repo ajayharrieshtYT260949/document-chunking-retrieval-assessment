@@ -1,0 +1,41 @@
+chunk_size,question_id,question,correct_page,retrieved_pages,top_scores,hit
+128,1,Who is responsible for owning and updating the employee handbook?,1,"[1, 1, 10]","[0.7263, 0.6718, 0.6249]",True
+128,2,Where can employees find the company's standard working schedule and attendance rules?,2,"[2, 2, 2]","[0.7768, 0.7616, 0.7171]",True
+128,3,How many annual paid leave days does the company provide?,3,"[3, 3, 3]","[0.8172, 0.7209, 0.7049]",True
+128,4,When does the company pay employees their monthly salary?,4,"[4, 4, 3]","[0.6669, 0.6307, 0.629]",True
+128,5,Where is the emergency assembly point located?,5,"[5, 5, 2]","[0.6343, 0.5526, 0.4844]",True
+128,6,Which email address should employees contact if they suspect their account has been compromised?,6,"[6, 6, 6]","[0.6919, 0.6604, 0.65]",True
+128,7,What information must employees avoid entering into public AI tools?,7,"[7, 6, 6]","[0.7888, 0.6769, 0.6623]",True
+128,8,Which section explains how employees can raise workplace grievances?,8,"[8, 8, 5]","[0.7262, 0.7062, 0.6593]",True
+128,9,During which months are formal employee performance reviews conducted?,9,"[9, 4, 3]","[0.7632, 0.6596, 0.613]",True
+128,10,How many calendar days of notice must an employee provide when resigning?,10,"[10, 3, 3]","[0.7871, 0.7365, 0.728]",True
+256,1,Who is responsible for owning and updating the employee handbook?,1,"[1, 1, 10]","[0.7289, 0.6272, 0.6249]",True
+256,2,Where can employees find the company's standard working schedule and attendance rules?,2,"[2, 2, 3]","[0.7978, 0.7171, 0.7064]",True
+256,3,How many annual paid leave days does the company provide?,3,"[3, 3, 4]","[0.8152, 0.7209, 0.6288]",True
+256,4,When does the company pay employees their monthly salary?,4,"[4, 4, 3]","[0.6644, 0.6307, 0.6064]",True
+256,5,Where is the emergency assembly point located?,5,"[5, 5, 2]","[0.5572, 0.4837, 0.4584]",True
+256,6,Which email address should employees contact if they suspect their account has been compromised?,6,"[6, 6, 5]","[0.6919, 0.6586, 0.611]",True
+256,7,What information must employees avoid entering into public AI tools?,7,"[7, 6, 8]","[0.691, 0.6897, 0.5998]",True
+256,8,Which section explains how employees can raise workplace grievances?,8,"[8, 5, 5]","[0.7201, 0.6593, 0.6563]",True
+256,9,During which months are formal employee performance reviews conducted?,9,"[9, 4, 3]","[0.6699, 0.6095, 0.6036]",True
+256,10,How many calendar days of notice must an employee provide when resigning?,10,"[3, 3, 10]","[0.7373, 0.7365, 0.7157]",True
+512,1,Who is responsible for owning and updating the employee handbook?,1,"[1, 5, 6]","[0.645, 0.6288, 0.6143]",True
+512,2,Where can employees find the company's standard working schedule and attendance rules?,2,"[2, 3, 4]","[0.8009, 0.6913, 0.6472]",True
+512,3,How many annual paid leave days does the company provide?,3,"[3, 4, 2]","[0.8095, 0.6308, 0.6184]",True
+512,4,When does the company pay employees their monthly salary?,4,"[4, 3, 9]","[0.6627, 0.6017, 0.5424]",True
+512,5,Where is the emergency assembly point located?,5,"[5, 2, 1]","[0.5509, 0.4357, 0.4357]",True
+512,6,Which email address should employees contact if they suspect their account has been compromised?,6,"[6, 8, 5]","[0.6805, 0.5926, 0.5912]",True
+512,7,What information must employees avoid entering into public AI tools?,7,"[6, 7, 8]","[0.6895, 0.6886, 0.6022]",True
+512,8,Which section explains how employees can raise workplace grievances?,8,"[8, 5, 1]","[0.719, 0.6606, 0.6229]",True
+512,9,During which months are formal employee performance reviews conducted?,9,"[9, 3, 2]","[0.6625, 0.5991, 0.5958]",True
+512,10,How many calendar days of notice must an employee provide when resigning?,10,"[3, 10, 2]","[0.7359, 0.7033, 0.6432]",True
+1024,1,Who is responsible for owning and updating the employee handbook?,1,"[1, 5, 6]","[0.645, 0.6288, 0.6143]",True
+1024,2,Where can employees find the company's standard working schedule and attendance rules?,2,"[2, 3, 4]","[0.8009, 0.6913, 0.6472]",True
+1024,3,How many annual paid leave days does the company provide?,3,"[3, 4, 2]","[0.8095, 0.6308, 0.6184]",True
+1024,4,When does the company pay employees their monthly salary?,4,"[4, 3, 9]","[0.6627, 0.6017, 0.5424]",True
+1024,5,Where is the emergency assembly point located?,5,"[5, 2, 1]","[0.5509, 0.4357, 0.4357]",True
+1024,6,Which email address should employees contact if they suspect their account has been compromised?,6,"[6, 8, 5]","[0.6805, 0.5926, 0.5912]",True
+1024,7,What information must employees avoid entering into public AI tools?,7,"[6, 7, 8]","[0.6895, 0.6886, 0.6022]",True
+1024,8,Which section explains how employees can raise workplace grievances?,8,"[8, 5, 1]","[0.719, 0.6606, 0.6229]",True
+1024,9,During which months are formal employee performance reviews conducted?,9,"[9, 3, 2]","[0.6625, 0.5991, 0.5958]",True
+1024,10,How many calendar days of notice must an employee provide when resigning?,10,"[3, 10, 2]","[0.7359, 0.7033, 0.6432]",True

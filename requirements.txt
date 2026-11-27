@@ -1,0 +1,9 @@
+PyMuPDF
+tiktoken
+langchain-text-splitters
+numpy
+matplotlib
+requests
+qdrant-client
+python-dotenv
+pytest

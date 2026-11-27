@@ -1,0 +1,5 @@
+chunk_size,overlap,total_chunks,successful_questions,total_questions,hit_rate
+128,13,32,10,10,100.0
+256,26,20,10,10,100.0
+512,51,10,10,10,100.0
+1024,102,10,10,10,100.0
